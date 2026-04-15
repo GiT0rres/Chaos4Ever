@@ -1,0 +1,21 @@
+.field-error {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.75rem;
+  color: #ff6b6b;
+  font-family: 'Nunito', sans-serif;
+}
+
+.alert {
+  padding: 10px 16px;
+  border-radius: 8px;
+  margin-bottom: 14px;
+  font-size: 0.85rem;
+  font-family: 'Nunito', sans-serif;
+  text-align: center;
+}
+.alert-success {
+  background: rgba(92, 232, 176, 0.15);
+  border: 1px solid #5ce8b0;
+  color: #5ce8b0;
+}
